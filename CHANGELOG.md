@@ -5,6 +5,50 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.11.4] - 2027-01-01
+
+### Fixed
+
+- fix: find weekly notes without the Periodic Notes plugin (d981373)
+- (9aef703)
+
+### Other
+
+- chore(deps-dev): bump the dev-dependencies group with 5 updates (45227b7)
+- (0033f36)
+- chore(deps-dev): bump eslint from 9.39.5 to 10.9.1 (94c3fd0)
+- (be47e7e)
+- chore(deps-dev): bump @humanfs/node from 0.16.7 to 0.16.8 (f8f0540)
+- (3ec667e)
+- chore(deps-dev): bump nano-staged from 0.9.0 to 1.0.2 (eabd2b6)
+- (876109a)
+- chore(deps-dev): bump fast-uri from 3.1.6 to 3.1.8 (cfd2217)
+- (3fdf357)
+- chore(deps-dev): bump the dev-dependencies group with 9 updates (f06bba9)
+- (8fc4541)
+- chore(deps-dev): bump brace-expansion from 1.1.18 to 1.1.21 (ccc43e7)
+- (bae753d)
+- chore(deps-dev): bump handlebars from 4.7.9 to 4.7.10 (6ac165f)
+- (656b854)
+- chore(deps-dev): bump fast-uri from 3.1.8 to 3.1.9 (2dc80ad)
+- (679fe48)
+- chore(deps-dev): bump the dev-dependencies group with 6 updates (bf577d5)
+- (849b9fd)
+- chore(deps-dev): bump @eslint/js from 9.39.5 to 10.0.1 (7e2fe19)
+- (7f34dad)
+- chore(deps-dev): bump the dev-dependencies group with 7 updates (a45a573)
+- (5247731)
+- chore: bump moment and obsidian (bd0b7a8)
+- (53eff80)
+- chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 (cfab538)
+- (86dfa1e)
+- chore(deps-dev): bump the dev-dependencies group with 6 updates (7e7f707)
+- (d0378d2)
+- chore(deps-dev): bump ws from 8.22.0 to 8.23.4 (22677d3)
+- (80a45d8)
+- chore: bump js-yaml (0d80fc9)
+- (903a7ff)
+
 ## [0.11.3] - 2026-08-26
 
 ### Fixed
@@ -15,6 +59,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Other
 
 - chore: log what carry over found and why it was empty (c9f2ec3)
+- [skip ci] Update version to v0.11.3 (06b46d9)
 
 ## [0.11.2] - 2026-08-26
 
